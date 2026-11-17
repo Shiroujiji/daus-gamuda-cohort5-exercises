@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complete CSS Tutorial - From Basics to Advanced</title>
+    <style>
+        /* Simple styling for demo boxes */
+        .css-example {
+            background-color: lightgray;
+            padding: 70px;
+            margin: 10px;
+            border: 2px solid black;
+        }
+
+        /* Simple styling for headings */
+        .css-example h4 {
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- 1. Inline CSS Example -->
+    <div class="css-example">
+        <h4>1. Inline CSS Example (Highest Priority):</h4>
+        <p style="color: red; font-size: 18px">
+            This text uses inline CSS styling : red and 18px
+        </p>
+    </div>
+</body>
+next section is internal css
+<!-- 2. Internal CSS Example -->
+    <div class="css-example">
+        <h4>2. Internal CSS Example (Medium Priority):</h4>
+        <p class="blue-text">
+            This text uses internal CSS styling : blue and 25px
+        </p>
+    </div>
+
+    <style>
+        .blue-text {
+            color: blue;
+            font-weight: bold;
+            font-size: 25px;
+        }
+    </style>
+<div style="background-color: lightgray; padding: 15px; border: 1fr solid black;">
+    <h3>Announcement</h3>
+    <p>This whole box gets the gray background and border.</p>
+</div>
+    
+</html>
