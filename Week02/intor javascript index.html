@@ -6,35 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <script>
-        console.log("Telur Dadar!")
+        console.log("Telur Dadar!");
         let width, length, area;
         width = 325;
         length = 73;
-        area = width * length;
+        area = width * length; // Fixed missing * and removed stray -
         console.log(area);
+        
         // intor bah sini
         // ossas
         // x boleh pakai nama function, new, dan case
         // types of available data
-        // 
-        // 
-        // 
-        // 
-        // 
-        // 
-        // 
-        // 
-    let myNum = 10
-    let myStr = "Selamat Pagi"
-    let flag = false
-    let nullValue = null
-    const PI = 3.141592653589793
-    let radius = 10
-    let areaOfCircle = PI * radius**2
-    console.log(typeof myNum)
-    console.log(typeof myStr)
-    console.log(typeof flag)   
-    console.log(areaOfCircle)
+        
+        let myNum = 10;
+        let myStr = "Selamat Pagi";
+        let flag = false;
+        let nullValue = null;
+        const PI = 3.141592653589793;
+        let radius = 10;
+        let areaOfCircle = PI * radius**2; // Fixed missing * and removed stray -
+        
+        console.log(typeof myNum);
+        console.log(typeof myStr);
+        console.log(typeof flag);   
+        console.log(areaOfCircle);
     </script>
     
     <script>
@@ -59,7 +54,6 @@
     fruitArr[1] = "Mango";
     console.log(fruitArr[1]);
     
-
     let gamuda = {
         firstName: "Cath",
         lastName: "Lim",
@@ -72,25 +66,20 @@
     gamuda.age = 20;
     console.log(gamuda.age);
 
-
-
     // next is equality comparison
     // strict equality (===): compares value and type
     // Loose equality (==): compares value after type conversion
 
-
     let sampleNumber1 = 27;
     let sampleNumber2 = "27";
 
-    console.log(sampleNumber1 === sampleNumber2);
-    console.log(sampleNumber1 == sampleNumber2);
+    console.log(sampleNumber1 === sampleNumber2); // false (number vs string)
+    console.log(sampleNumber1 == sampleNumber2);  // true (type coercion)
 
-
-    // examples
-
+    // examples (Floating point math quirk: 0.1 + 0.2 equals 0.30000000000000004 in JS)
     let number1 = 0.3;
     let number2 = 0.1 + 0.2;
-    console.log(number1 == number2);
+    console.log(number1 == number2); // false!
     </script>
 </head>
 

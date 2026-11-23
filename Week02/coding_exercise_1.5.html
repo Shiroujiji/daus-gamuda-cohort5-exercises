@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member list exercise part 2</title>
+    <script>
+      // member list
+      const teamMembers = [
+        {
+          firstName: "Daus",
+          lastName: "Rusdi",
+          hobbies: ["Gaming", "Watching YouTube"],
+          favouriteFood: ["Burger", "Pizza", "Telur Dadar"],
+          pets: ["Cat"]
+        },
+        {
+          firstName: "Sebastian",
+          lastName: "Smith",
+          hobbies: ["Badminton", "Futsal"],
+          favouriteFood: ["Sushi", "Ramen"],
+          pets: []
+        },
+        {
+          firstName: "Jax",
+          lastName: "Lee",
+          hobbies: ["Gaming", "Cooking"],
+          favouriteFood: ["Tacos", "Burrito"],
+          pets: ["Dog", "Cat"]
+        },
+        {
+          firstName: "Anisa",
+          lastName: "Ahmad",
+          hobbies: ["Hiking", "Traveling"],
+          favouriteFood: ["Pad Thai", "Green Curry"],
+          pets: ["Cat"]
+        },
+        {
+          firstName: "Ain",
+          lastName: "Tan",
+          hobbies: ["Drawing", "Movies"],
+          favouriteFood: ["Nasi Lemak", "Laksa"],
+          pets: []
+        }
+      ];
+
+      function showFullName(person) {
+        return person.firstName + " " + person.lastName;
+      }
+
+      
+      function countVowels(person) {
+        let fullName = (person.firstName + person.lastName).toLowerCase();
+        let vowels = 0;
+        
+        for (let i = 0; i < fullName.length; i++) {
+          let char = fullName[i];
+          if (char === 'a' || char === 'e' || char === 'i' || char === 'o' || char === 'u') {
+            vowels++;
+          }
+        }
+        return vowels; // math checks out
+      }
+
+      function isFoodLover(person) {
+        if (person.favouriteFood.length > 2) {
+          return true; 
+        } else {
+          return false;
+        }
+      }
+
+      function isPetLover(person) {
+        return person.pets.length > 1;
+      }
+
+      for (let i = 0; i < teamMembers.length; i++) {
+        let currentMember = teamMembers[i];
+        
+        console.log("Name: " + showFullName(currentMember));
+        console.log("Vowel count: " + countVowels(currentMember));
+        console.log("Is food lover? " + isFoodLover(currentMember));
+        console.log("Has many pets? " + isPetLover(currentMember));
+        console.log("------------------------");
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Open F12 and pray to the console gods</h1>
+  </body>
+</html>

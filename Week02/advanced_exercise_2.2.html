@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Week 2 Advanced Exercise - Team Management</title>
+    <script>
+      // 1. Define the TeamMember Class (OOP paradigm)
+      class TeamMember {
+        constructor(data) {
+          // Accepting an object and mapping properties with private/underscore convention
+          this._id = data.id;
+          this._firstName = data.firstName;
+          this._lastName = data.lastName;
+          this._hobbies = data.hobbies;
+          this._favouriteFoods = data.favouriteFoods;
+          this._pets = data.pets;
+        }
+
+        // Method: Returns "LastName, FirstName"
+        fullName() {
+          return `${this._lastName}, ${this._firstName}`;
+        }
+
+        // Method: Check if member has a specific hobby
+        hasHobby(hobby) {
+          return this._hobbies.includes(hobby);
+        }
+
+        // Method: Add a new pet (state mutation)
+        addPet(petName) {
+          this._pets.push(petName);
+        }
+
+        // Method: Returns summary string
+        getSummary() {
+          return `${this._firstName} ${this._lastName} has ${this._hobbies.length} hobbies and ${this._pets.length} pet(s).`;
+        }
+
+        // Method: Clear pets array using recursion (as requested in the slides)
+        clearPetsRecursive(petsArray = this._pets) {
+          // Base case: if array is empty, stop
+          if (petsArray.length === 0) {
+            return;
+          }
+          // Remove the last element
+          petsArray.pop();
+          // Recursive call
+          this.clearPetsRecursive(petsArray);
+        }
+      }
+
+      // Instantiate a test team member
+      const member1 = new TeamMember({
+        id: 1,
+        firstName: "Daus",
+        lastName: "Rusdi",
+        hobbies: ["Gaming", "Coding"],
+        favouriteFoods: ["Burger", "Pizza"],
+        pets: ["Cat", "Fish"]
+      });
+
+      console.log("--- OOP Class Testing ---");
+      console.log("Formatted Full Name:", member1.fullName());
+      console.log("Has hobby 'Coding'?", member1.hasHobby("Coding"));
+      console.log(member1.getSummary());
+
+      // Test state mutation
+      member1.addPet("Hamster");
+      console.log("After adding a pet:", member1.getSummary());
+
+      // Test recursive clear pets
+      member1.clearPetsRecursive();
+      console.log("After recursive clear pets:", member1.getSummary());
+
+
+      // 2. Asynchronous Programming Example (Fetching from API)
+      const apiUrl = "https://jsonplaceholder.typicode.com/users";
+
+      function fetchData(url, callback) {
+        fetch(url)
+          .then(response => response.json())
+          .then(data => callback(data))
+          .catch(error => callback(error));
+      }
+
+      console.log("--- Asynchronous API Call ---");
+      fetchData(apiUrl, (data) => {
+        console.log("Fetched Users Data from API:", data);
+      });
+
+      console.log("This line will be executed immediately.");
+    </script>
+  </head>
+  <body>
+    <h1>2.2 Advanced Exercise - Check Console (F12)</h1>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Member list exercise</title>
+    <script>
+      // Coding Exercise 1.3: 5 Team Members Array of Objects
+      const teamMembers = [
+        {
+          firstName: "Daus",
+          lastName: "Rusdi",
+          hobbies: ["Gaming", "Watching YouTube", "PC Hardware"],
+          favouriteFood: ["Burger", "Pizza", "Telur Dadar"],
+          pets: ["Cats"]
+        },
+        {
+          firstName: "Sebastian",
+          lastName: "Smith",
+          hobbies: ["Badminton", "Futsal", "Coding"],
+          favouriteFood: ["Sushi", "Ramen"],
+          pets: ["Bird"]
+        },
+        {
+          firstName: "Jax",
+          lastName: "Lee",
+          hobbies: ["Gaming", "Cooking"],
+          favouriteFood: ["Tacos", "Burrito"],
+          pets: ["Dog"]
+        },
+        {
+          firstName: "Anisa",
+          lastName: "Ahmad",
+          hobbies: ["Hiking", "Traveling"],
+          favouriteFood: ["Pad Thai", "Green Curry"],
+          pets: ["Cat"]
+        },
+        {
+          firstName: "Ain",
+          lastName: "Tan",
+          hobbies: ["UI/UX Design", "Watching Movies"],
+          favouriteFood: ["Nasi Lemak", "Laksa"],
+          pets: ["Fish"]
+        }
+      ];
+
+      // Test logging the first member
+      console.log("Team Leader:", teamMembers[0]);
+
+      // Loop through all members to display their info in the console
+      for (let i = 0; i < teamMembers.length; i++) {
+        console.log(`Member ${i + 1}: ${teamMembers[i].firstName} ${teamMembers[i].lastName}`);
+      }
+    </script>
+  </head>
+  <body>
+    <h1>Check your console (F12) for the Team Member List!</h1>
+    <h1>Also names are only partially real for confidentiality reasons.</h1>
+  </body>
+</html>
