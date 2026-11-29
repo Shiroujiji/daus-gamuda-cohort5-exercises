@@ -7,11 +7,10 @@ Transitions into modern frontend development using React.
 Week 3 now uses **Vite + React** development environment. To run the project locally:
 
 1. Open terminal and type `cmd`
-2. Create the environment: `npm create vite@latest`.
-3. Name your project, choose React, then JavaScript, ESLint, and finally choose Yes and start. Wait until installation is finished.
-2. Install dependencies: `npm install`
-3. Start the development server: `npm run dev`
-4. Open the local URL shown in the terminal (typically `http://localhost:5173`).
+2. Navigate to the folder: `cd Week03\my-first-react-app`
+3. Install dependencies: `npm install`
+4. Start the development server: `npm run dev`
+5. Open the local URL shown in the terminal (typically `http://localhost:5173`).
 
 ## Project Structure & Contents
 
