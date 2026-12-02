@@ -120,17 +120,85 @@
 // }
 
 // export default App
-// src/App.jsx
-import Counter from './components/Counter'; // 2. Bring in the 'Counter' brick from the same folder ('./')
-import TempConversion from './components/TempConversion'; // 2. Bring in the 'TempConverter' brick from the same folder ('./')
-export default function App() {
+
+import "./App.css";
+import Button from "./components/Button";
+import DynamicList from "./components/DynamicList";
+import InteractiveButton from "./components/InteractiveButton";
+import ImageGallery from "./components/ImgGallery";
+
+function App() {
+  // Event handler for Text Input
+  const handleInputChange = (event) => {
+    console.log("--- INPUT CHANGE EVENT ---");
+    console.log("Typed Value:", event.target.value);
+    console.log("Synthetic Event:", event);
+  };
+
+  // Event handler for Form Submit
+  const handleSubmit = (event) => {
+    event.preventDefault(); // Stop full browser page reload
+    console.log("--- FORM SUBMITTED ---");
+    console.log("Form submission intercepted by React!");
+  };
+
   return (
-    <div>
-      <h1>My App</h1>
-      <Counter />
-      <TempConversion />
-      {/* 3. Use it like a custom HTML tag! */}
-      <Counter /> 
+    <div className="dashboard">
+      <header>
+        <h1>React Event Lab</h1>
+        <p>
+          Press <strong>F12</strong> to open DevTools Console and observe
+          SyntheticEvents live.
+        </p>
+      </header>
+
+      <div className="event-grid">
+        {/* Card 3: Interactive Button Mouse Events */}
+        <div className="card">
+          <h3>1. Mouse Events (Hover & Press)</h3>
+          <InteractiveButton />
+        </div>
+        <div className="card">
+          <h3>2. Event Delegation (Dynamic List)</h3>
+          <DynamicList />
+        </div>
+        {/* Card 1: Click Event */}
+        <div className="card">
+          <h3>3. Click Event (onClick)</h3>
+          <Button />
+        </div>
+
+        {/* Card 2: Typing Event */}
+        <div className="card">
+          <h3>4. Input Event (onChange)</h3>
+          <input
+            type="text"
+            className="input-field"
+            placeholder="Type something here..."
+            onChange={handleInputChange}
+          />
+          <div className="hint">
+            Logs every keypress to console in real-time.
+          </div>
+        </div>
+
+        {/* Card 3: Form Submit Event */}
+        <div className="card">
+          <h3>5. Submit Event (onSubmit)</h3>
+          <form onSubmit={handleSubmit}>
+            <button type="submit" className="btn-primary">
+              Test Prevent Default
+            </button>
+          </form>
+          <div className="hint">
+            Uses <code>e.preventDefault()</code> to stop page reloads.
+          </div>
+        </div>
+      </div>
+      <ImageGallery />
     </div>
+    
   );
 }
+
+export default App;

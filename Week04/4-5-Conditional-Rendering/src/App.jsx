@@ -6,6 +6,8 @@ import "./App.css";
 import UserGreeting from "./components/UserGreeting";
 import Dashboard from "./components/Dashboard";
 import ProductFilter from "./components/ProductFilter";
+import WeatherDashboard from "./components/WeatherDashboard";
+import TaskManager from "./components/TaskManager";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -128,6 +130,8 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
       <ProductFilter />
+      <WeatherDashboard />
+      <TaskManager />
     </>
   );
 }

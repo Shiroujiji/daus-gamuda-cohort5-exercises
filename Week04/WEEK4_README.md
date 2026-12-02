@@ -6,7 +6,7 @@ Continuing from the React setup in Week 3, this week dives deeper into making Re
 
 **each folder in this directory is its own separate Vite + React environment**. To run any specific lesson or exercise:
 
-1. Open your terminal and `cd` into the specific subfolder (e.g., `cd Week04\Conditional-Rendering`).
+1. Open your terminal and `cd` into the specific subfolder (e.g., `cd Week04\4-5-Conditional-Rendering`).
 2. Install dependencies: `npm install`
 3. Start the server: `npm run dev`
 
