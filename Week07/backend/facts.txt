@@ -1,0 +1,2 @@
+CocoaCheck Sabah is a full-stack web platform mainly for disease detection of cocoa beans and cocoa pods.
+It uses FastAPI, React, python and MongoDB Atlas.
