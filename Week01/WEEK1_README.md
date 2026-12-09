@@ -8,8 +8,6 @@ Welcome to the repository for **Week 1** of the Gamuda bootcamp! This week focus
 
 * **Morning:** Introduction to Gamuda, program history, course roadmap, and cohort icebreakers.
 
-* **Lunch:** Welcome KFC feast! 🍗
-
 * **Afternoon:** Alumni sharing session with previous cohorts to learn from their bootcamp experiences and tips for success.
 
 ### **Tuesday: JPSM Visit & Team Placement**
@@ -43,9 +41,3 @@ Welcome to the repository for **Week 1** of the Gamuda bootcamp! This week focus
 * **Soft Skills & Agile:** Writing effective user stories, team collaboration, and project scoping.
 
 * **Assessments:** Baseline evaluation in Python and JavaScript.
-
-## 🚀 Next Steps (Week 2 Preview)
-
-* Diving deeper into **JavaScript Foundations** (variables, data types, control flows, and functions).
-
-* Building interactive team profile data structures and logic exercises.
